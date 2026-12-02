@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Underground Kingdom</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header id="inicio" class="portada">
+    <h1>The Underground Kingdom</h1>
+    <p>Una aventura gráfica interactiva</p>
+    <a class="boton" href="#jugar">¡Jugar ahora!</a>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#tematica">Temática</a></li>
+        <li><a href="#proceso">Proceso</a></li>
+        <li><a href="#equipo">Equipo</a></li>
+        <li><a href="#jugar">Jugar</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <section id="tematica">
+        <h2>Temática</h2>
+        <h3>El Reino Subterráneo (Basado en la obra de Edward Packard)</h3>
+        <p>La historia comienza durante una expedición científica en los glaciares de Groenlandia, donde un derrumbe en el hielo arroja al protagonista hacia las profundidades de un mundo oculto bajo la superficie terrestre.</p>
+        <p>Al despertar en el fondo del abismo, el jugador se enfrenta a una encrucijada con tres caminos que exploran distintas facetas de este mundo desconocido: la tecnología perdida, la naturaleza fantástica y las civilizaciones antiguas.</p>
+        <p>En esta entrega, el recorrido se enfoca exclusivamente en el Camino del Nido (Aventura y Fantasía). Al caer al fondo del volcán, el protagonista divisa un nido y, al acercarse, descubre a un Ave Gigante que le ofrece ayudarlo a escapar y regresar a la superficie de Groenlandia.</p>
+        <p>A medida que inician el ascenso juntos, el jugador debe poner a prueba sus reflejos para esquivar las constantes lluvias de piedras que caen desde los acantilados del volcán, avanzando cada vez más hacia la salida. Dependiendo de su habilidad para sobrevivir a los derrumbes durante la subida, el jugador logrará llegar a la superficie junto al Ave Gigante (victoria) o fracasará en el intento (Game Over).</p>
+    </section>
+
+    <section id="proceso">
+        <h2>Proceso de producción</h2>
+        <div class="tarjetas">
+
+            <article>
+                <h3>1. Idea y bocetos</h3>
+                <p>Trasladamos la atmósfera de la expedición subterránea a una mecánica de supervivencia y esquive vertical. El objetivo del jugador es controlar al explorador con las flechas del teclado para esquivar una lluvia constante de rocas que caen desde las alturas mientras el escenario desciende progresivamente hasta alcanzar la meta.</p>
+            </article>
+
+            <article>
+                <h3>2. Programación</h3>
+                <p>Dividimos la lógica en clases independientes para mantener el proyecto modular y escalable:</p>
+                <ul>
+                    <li><strong>Juego:</strong> controla la máquina de estados (inicio, jugando, gameover, ganaste), el desplazamiento del fondo, la detección de clics en los botones de interfaz y el reciclaje continuo de obstáculos.</li>
+                    <li><strong>Personaje:</strong> gestiona el desplazamiento en cuatro direcciones, el cambio dinámico de sprites, el sistema de 3 vidas (representadas visualmente en pantalla) y el estado de salud del explorador.</li>
+                    <li><strong>Piedra:</strong> genera 20 obstáculos simultáneos con tamaños, velocidades y rotación angular aleatorios, calculando la distancia radial para detectar colisiones y destruir las rocas al impactar.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>3. Imágenes</h3>
+                <p>Diseñamos e integramos los recursos gráficos en formato .png y .jpg para una resolución panorámica de 800x450 píxeles. Creamos pantallas de interfaz específicas (Inicio, Game Over y Ganaste), un fondo continuo con desplazamiento vertical, tres variantes de rocas con rotación dinámica y sprites direccionales para el movimiento del personaje (izquierda, derecha y arriba).</p>
+            </article>
+
+            <article>
+                <h3>4. Frameworks y librerías</h3>
+                <p>Para el sitio web usamos <strong>Water.css</strong>, un framework CSS class-less tomado del listado <em>awesome-css-frameworks</em>. Da estilo base a las etiquetas HTML (títulos, párrafos, listas, desplegables) sin necesidad de clases, y lo personalizamos con nuestra propia paleta de colores y tipografías (Cinzel y Lora, de Google Fonts) para que combine con la ambientación del juego.</p>
+                <p>Para el juego usamos <strong>p5.js</strong>, una librería de JavaScript de programación creativa. Nos permitió dibujar en el canvas, cargar las imágenes, animar las rocas y el fondo, y manejar el teclado y el mouse.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="equipo">
+        <h2>Equipo</h2>
+        <div class="equipo">
+            <figure>
+                <figcaption><strong>Ailin Mercado</strong></figcaption>
+            </figure>
+            <figure>
+                <figcaption><strong>Carlos Puebla</strong></figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <section id="jugar">
+        <h2>Jugar</h2>
+        <p>Hacé clic dentro del juego para empezar.</p>
+        <iframe src="p5/index.html" title="Juego" allowfullscreen></iframe>
+        <p>
+            <a class="boton" href="p5/index.html" target="_blank">Abrir en pantalla completa</a>
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>TP Final · Materia · Comisión X · Año</p>
+    <p>Ailin Mercado y Carlos Puebla</p>
+    <p>Hecho con Water.css y p5.js</p>
+</footer>
+
+</body>
+</html>
