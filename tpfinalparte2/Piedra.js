@@ -5,7 +5,7 @@ class Piedra {
     this.vel = random(1, 2.5);
     this.rota = false;
 
-    this.numeroImagen = floor (random(3));
+    this.numeroImagen = int (random(3));
     this.ancho = random(35, 70);
     this.alto = this.ancho;
 
